@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Apple - Proyecto Marketing Digital</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background: #f6f6f6; }
+        h1, h2, h3 { color: #333; }
+        .logo { width: 150px; }
+        .section { background: white; padding: 20px; margin-bottom: 20px; border-radius: 10px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 10px; }
+        table, th, td { border: 1px solid #aaa; }
+        th, td { padding: 10px; text-align: left; }
+        iframe { width: 100%; height: 300px; border-radius: 10px; }
+    </style>
+</head>
+<body>
+
+    <div class="section">
+        <h1>Apple Inc.</h1>
+        <img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Apple_logo_black.svg" alt="Apple Logo" />
+        <h2>Enpresaren aurkezpena</h2>
+        <p>Apple mundu mailan liderra den teknologia-enpresa bat da, gailu elektronikoak, softwarea eta zerbitzu digitalak diseinatu eta fabrikatzen dituena. Bere produktuen artean daude iPhone, iPad, Mac, Apple Watch eta Apple TV, baita iCloud, Apple Music eta App Store bezalako zerbitzuak ere.</p>
+        <p><strong>Sektorea:</strong> Teknologia eta elektronika.</p>
+        <p><strong>Produktuak / Zerbitzuak:</strong> Smartphoneak, ordenagailuak, osagarriak, hodeiko zerbitzuak, edukien streaming-a.</p>
+        <p><strong>Xede-publikoa:</strong> Teknologia aurreratua baloratzen duten erabiltzaileak, diseinu eta kalitate altua bilatzen dutenak, esparru profesional eta pertsonalerako.</p>
+    </div>
+
+    <div class="section">
+        <h2>Online bezeroaren profila</h2>
+        <table>
+            <tr>
+                <th>Bezero mota</th>
+                <th>Portaera digitala</th>
+            </tr>
+            <tr>
+                <td>Prosumitzaileak</td>
+                <td>Markari buruzko informazioa sortzen eta partekatzen dute, sare sozialetan aktiboak.</td>
+            </tr>
+            <tr>
+                <td>Informazio sortzaileak</td>
+                <td>Produktuen berrikuspenak idazten dituzte, foroetan parte hartzen dute.</td>
+            </tr>
+            <tr>
+                <td>Interes handiko erabiltzaileak</td>
+                <td>Webgune ofiziala eta YouTube kanalak kontsultatzen dituzte erosketa aurretik.</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="section">
+        <h2>E-Marketing Mix-a (4P Digitalak)</h2>
+        <table>
+            <tr><th>4P</th><th>Deskribapena</th></tr>
+            <tr>
+                <td>Produktua</td>
+                <td>Diseinu premiuma, ekosistema integratua eta berrikuntza teknologikoa. Linean erraz merkaturatzen da marka ezaguna eta bilatua delako.</td>
+            </tr>
+            <tr>
+                <td>Prezioa</td>
+                <td>Prezio altuko estrategia (premium). Lehiakideekin alderatuta, balio erantsi handiagoa eskaintzen du.</td>
+            </tr>
+            <tr>
+                <td>Banaketa</td>
+                <td>Webgunea, Apple Store online, marketplace-ak, operadore mugikorrak eta sare sozialak.</td>
+            </tr>
+            <tr>
+                <td>Komunikazioa</td>
+                <td>Publizitate digitala, sare sozialetako kanpainak, email marketina, marketin birala.</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="section">
+        <h3>Online publizitatea</h3>
+        <ul>
+            <h3>Bannerrak</h3>
+            <h3>Pop-up edo Interstitials</h3>
+            <h3>Eduki-babesak (Sponsorizazioa)</h3>
+            <h3>Mikrosites edo kanpaina bereziak</h3>
+            <h3>Aliantzak / Afiliazio programak</h3>
+            <h3>Marketin birala</h3>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>SEO & SEM Estrategia</h2>
+        <h3>Gako-hitz estrategikoak (SEO)</h3>
+        <ol>
+            <li>iPhone berria</li>
+            <li>Apple Macbook</li>
+            <li>Apple Watch prezioa</li>
+            <li>Apple denda online</li>
+            <li>iCloud zerbitzuak</li>
+        </ol>
+        <p>Hitz hauek webguneko tituluetan, metadatuetan eta edukietan txertatuko lirateke SEO hobetzeko.</p>
+
+        <h3>SEM Kanpaina</h3>
+        <p>Google Ads estiloan diseinatutako kanpaina:</p>
+        <p><strong>Iragarkia:</strong> "Ezagutu iPhone berriena — Diseinu paregabea eta errendimendu ikaragarria. Erosi orain!"</p>
+        <p><strong>Aurrekontua:</strong> 10€/egun.</p>
+        <a href="https://ads.google.com" target="_blank">SEM adibidea (Google Ads)</a>
+
+        <h3>SEO noiz? SEM noiz?</h3>
+        <p>SEO epe luzerako estrategia da, marka ikuspena pixkanaka handitzeko. SEM, berriz, kanpaina azkar eta zehatzetarako erabiltzen da, trafiko berehalakoa bilatzen denean.</p>
+    </div>
+
+    <div class="section">
+        <h2>Newsletter</h2>
+        <p><strong>Helburua:</strong> Produktu berriak, deskontuak eta Apple-ren berriak erabiltzaileei helaraztea.</p>
+        <p><strong>Nori zuzendua:</strong> Apple zaleei eta interesdunei.</p>
+        <p><strong>Maiztasuna:</strong> Hilero.</p>
+
+        <h3>Blog korporatiboa</h3>
+        <a href="https://www.apple.com/newsroom/" target="_blank">Apple Blog - Newsroom</a>
+    </div>
+
+    <div class="section">
+        <h2>Araudia eta Autoerregulazioa</h2>
+        <ul>
+            <li>RGPD - <a href="https://europa.eu/" target="_blank">Datuen babesa</a></li>
+            <li>LSSI - <a href="https://www.boe.es/" target="_blank">Informazioaren gizarte zerbitzuak</a></li>
+            <li>Cookie politika - <a href="https://www.apple.com/legal/" target="_blank">Apple Lege orria</a></li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <h2>Formularioa</h2>
+        <form>
+            <label>Izena:</label><br>
+            <input type="text" /><br><br>
+
+            <label>Emaila:</label><br>
+            <input type="email" /><br><br>
+
+            <label>Mezua:</label><br>
+            <textarea></textarea><br><br>
+
+            <button type="submit">Bidali</button>
+        </form>
+    </div>
+
+    <div class="section">
+        <h2>Musika eta bideoa</h2>
+        <p>Apple-ren bideo korporatiboa:</p>
+        <iframe src="https://www.youtube.com/embed/wGoM_wVrwng"></iframe>
+
+        <p>Musika (Apple Music estiloan):</p>
+        <audio controls>
+            <source src="Apple musica.mp3" type="audio/wav" />
+        </audio>
+    </div>
+
+</body>
+</html>
